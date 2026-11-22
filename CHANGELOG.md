@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The project follows
 
 ## [Unreleased]
 
+- Networks far away can now buy a remote port into an exchange you founded. Each one is a circuit from one of your POPs to the exchange, carried on your backbone and paid per Gbps, and its network joins as a member and peers with you; an exchange takes up to half its fabric's member limit in remote ports, on top of its local members. Most requests come from fairly near, and a busy exchange draws networks from farther away than a new one.
+
 ## [5.11.1] — 2026-12-04
 
 - With Geopolitics on, the dark fiber window now says why fiber is not for sale: a state gateway, or a closed border, instead of always blaming the Chinese border.

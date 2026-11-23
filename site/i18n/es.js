@@ -7010,6 +7010,8 @@
 "settings.nc_quiet":"Tranquilo",
 "settings.nc_topic_note":"Importantes: solo problemas e hitos. Solo registro: no aparece nada. ⏸️ para el reloj ante problemas.",
 "settings.pace_t_per_day":"{t} por día simulado",
+"settings.real_names":"Nombres reales de empresas",
+"settings.real_names_note":"Muestra la empresa real detrás de cada juego de palabras. Solo en pantalla; tu partida guarda los nombres del juego. Recarga la página.",
 "settings.saved_on_this_device":"Guardado en este dispositivo.",
 "settings.serious_tubes":"Serious Tubes",
 "settings.serious_tubes_note":"Estos tubos van en serio. Cambia el aspecto de dibujos animados y las frases originales por algo demasiado pretencioso.",

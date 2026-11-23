@@ -7010,6 +7010,8 @@
 "settings.nc_quiet":"Discreto",
 "settings.nc_topic_note":"Importantes: só problemas e marcos. Só registro: nada aparece. ⏸️ para o relógio em problemas.",
 "settings.pace_t_per_day":"{t} por dia simulado",
+"settings.real_names":"Nomes reais das empresas",
+"settings.real_names_note":"Mostra a empresa real por trás de cada trocadilho. Só na tela; o seu save mantém os nomes do jogo. Recarrega a página.",
 "settings.saved_on_this_device":"Salvo neste dispositivo.",
 "settings.serious_tubes":"Serious Tubes",
 "settings.serious_tubes_note":"Estes tubos são sérios. Troca o visual de desenho animado e as frases originais por algo pretensioso demais.",

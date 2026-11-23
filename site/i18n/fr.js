@@ -7010,6 +7010,8 @@
 "settings.nc_quiet":"Discret",
 "settings.nc_topic_note":"Importants : seulement ennuis et étapes. Journal seul : rien ne s’affiche. ⏸️ arrête l’horloge en cas d’ennui.",
 "settings.pace_t_per_day":"{t} par jour simulé",
+"settings.real_names":"Vrais noms des entreprises",
+"settings.real_names_note":"Affiche la vraie entreprise derrière chaque jeu de mots. Affichage seulement ; ta sauvegarde garde les noms du jeu. Recharge la page.",
 "settings.saved_on_this_device":"Sauvegardées sur cet appareil.",
 "settings.serious_tubes":"Serious Tubes",
 "settings.serious_tubes_note":"Ces tubes sont sérieux. Remplace l'aspect cartoon et les phrases d'origine par quelque chose de bien trop prétentieux.",

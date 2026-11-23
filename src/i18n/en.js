@@ -7011,6 +7011,8 @@
 "settings.nc_quiet":"Quiet",
 "settings.nc_topic_note":"Important: only trouble and milestones pop up. Log only: none do. ⏸️ stops the clock on trouble.",
 "settings.pace_t_per_day":"{t} per simulated day",
+"settings.real_names":"Real company names",
+"settings.real_names_note":"Shows the real company behind each pun. Display only; your save keeps the game names. Reloads the page.",
 "settings.saved_on_this_device":"Saved on this device.",
 "settings.serious_tubes":"Serious Tubes",
 "settings.serious_tubes_note":"These tubes are serious. Swap the original cartoon appearance and phrases for something far too pretentious.",

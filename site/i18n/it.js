@@ -7196,7 +7196,7 @@
 "title.lifeline_mode":"Salvagente",
 "title.lifeline_mode_desc":"Il tuo POP di casa è permanente. Un POP senza percorso attivo verso di esso serve lo 0%.",
 "title.market_forces_mode":"Modalità Forze di mercato",
-"title.market_forces_mode_desc":"Prezzi realistici: il transito all'ingrosso si vende più caro, i circuiti semplici costano meno, e i circuiti difficili da consegnare pagano un premio più alto.",
+"title.market_forces_mode_desc":"Prezzi realistici: il transito all'ingrosso si vende più caro, i circuiti semplici costano meno, i circuiti difficili da consegnare pagano un premio più alto, e il transito che compri costa meno col passare degli anni.",
 "title.name_your_network":"Dai un nome alla tua rete",
 "title.new_in_series_of_tubes_v":"Novità di Series of Tubes {v}",
 "title.one_network_one_knot_no_clock":"Una rete, un nodo da sciogliere. Niente orologio.",

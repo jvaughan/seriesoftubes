@@ -7197,6 +7197,8 @@
 "title.huge_eyeball_market_pricey":"거대한 개인 사용자 시장. 이웃들은 비싸요.",
 "title.lifeline_mode":"생명줄",
 "title.lifeline_mode_desc":"홈 POP는 영구적이에요. 홈 POP로 가는 연결이 없는 POP는 0%만 서비스해요.",
+"title.market_forces_mode":"시장 원리 모드",
+"title.market_forces_mode_desc":"현실 가격: 도매 트랜짓은 더 비싸게, 일반 회선은 더 싸게 팔리고, 제공하기 어려운 회선은 값을 더 받고, 사들이는 트랜짓은 해가 갈수록 싸지며, 다른 네트워크들이 트랜짓을 사려고 나를 견줘 봐요.",
 "title.name_your_network":"네트워크 이름 짓기",
 "title.new_in_series_of_tubes_v":"Series of Tubes {v}의 새로운 기능",
 "title.one_network_one_knot_no_clock":"네트워크 하나, 풀어야 할 매듭 하나. 시간 제한 없음.",

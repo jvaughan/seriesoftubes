@@ -7195,6 +7195,8 @@
 "title.huge_eyeball_market_pricey":"Énorme marché d’eyeballs. Voisins chers.",
 "title.lifeline_mode":"Bouée de sauvetage",
 "title.lifeline_mode_desc":"Ton POP d’origine est permanent. Un POP sans chemin actif vers lui sert 0 %.",
+"title.market_forces_mode":"Mode Lois du marché",
+"title.market_forces_mode_desc":"Des prix réalistes : le transit de gros se vend plus cher, les circuits simples moins cher, et le transit que vous achetez baisse aussi.",
 "title.name_your_network":"Nomme ton réseau",
 "title.new_in_series_of_tubes_v":"Nouveautés de Series of Tubes {v}",
 "title.one_network_one_knot_no_clock":"Un réseau, un nœud à défaire. Pas d’horloge.",

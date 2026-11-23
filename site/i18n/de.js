@@ -7197,6 +7197,8 @@
 "title.huge_eyeball_market_pricey":"Riesiger Privatkundenmarkt. Teure Nachbarn.",
 "title.lifeline_mode":"Rettungsleine",
 "title.lifeline_mode_desc":"Dein Heimat-POP ist unantastbar. Ein POP ohne aktiven Weg dorthin versorgt 0 %.",
+"title.market_forces_mode":"Marktkräfte-Modus",
+"title.market_forces_mode_desc":"Preise wie in der echten Welt: Wholesale-Transit bringt mehr, einfache Leitungen weniger, und eingekaufter Transit wird auch billiger.",
 "title.name_your_network":"Gib deinem Netz einen Namen",
 "title.new_in_series_of_tubes_v":"Neu in Series of Tubes {v}",
 "title.one_network_one_knot_no_clock":"Ein Netz, ein Knoten zum Entwirren. Keine Uhr.",

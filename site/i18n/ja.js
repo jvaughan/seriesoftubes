@@ -7198,6 +7198,8 @@
 "title.huge_eyeball_market_pricey":"巨大な個人ユーザー市場。周辺は割高。",
 "title.lifeline_mode":"ライフライン",
 "title.lifeline_mode_desc":"ホームPOPは永久に残ります。ホームPOPへの有効な経路がないPOPは0%しか提供できません。",
+"title.market_forces_mode":"市場原理モード",
+"title.market_forces_mode_desc":"現実の価格：ホールセールのトランジットは高く、普通の回線は安く売れ、届けにくい回線は高くつき、買うトランジットは年々安くなり、他のネットワークがあなたからトランジットを買おうと比べに来ます。",
 "title.name_your_network":"ネットワークに名前を付ける",
 "title.new_in_series_of_tubes_v":"Series of Tubes {v} の新機能",
 "title.one_network_one_knot_no_clock":"ネットワーク1つ、ほどく結び目1つ。時間制限なし。",

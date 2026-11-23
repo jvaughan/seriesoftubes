@@ -7196,7 +7196,7 @@
 "title.lifeline_mode":"Cabo salvavidas",
 "title.lifeline_mode_desc":"Tu POP de origen es permanente. Un POP sin camino activo hasta él sirve el 0 %.",
 "title.market_forces_mode":"Modo Fuerzas del mercado",
-"title.market_forces_mode_desc":"Precios del mundo real: el tránsito mayorista se vende más caro, los circuitos simples más baratos, y el tránsito que compras también se abarata.",
+"title.market_forces_mode_desc":"Precios del mundo real: el tránsito mayorista se vende más caro, los circuitos simples más baratos, y los circuitos difíciles de entregar pagan una prima mayor.",
 "title.name_your_network":"Ponle nombre a tu red",
 "title.new_in_series_of_tubes_v":"Novedades de Series of Tubes {v}",
 "title.one_network_one_knot_no_clock":"Una red, un nudo que deshacer. Sin reloj.",

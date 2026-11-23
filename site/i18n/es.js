@@ -7011,6 +7011,8 @@
 "settings.nc_topic_note":"Importantes: solo problemas e hitos. Solo registro: no aparece nada. ⏸️ para el reloj ante problemas.",
 "settings.pace_t_per_day":"{t} por día simulado",
 "settings.saved_on_this_device":"Guardado en este dispositivo.",
+"settings.serious_tubes":"Serious Tubes",
+"settings.serious_tubes_note":"Estos tubos van en serio. Cambia el aspecto de dibujos animados y las frases originales por algo demasiado pretencioso.",
 "settings.the_agent_moves_it":"Lo mueve el agente",
 "settings.the_clock_while_an_agent_plays":"El reloj mientras juega un agente",
 "settings.theme":"Tema",

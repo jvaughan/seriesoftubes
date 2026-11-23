@@ -7013,6 +7013,8 @@
 "settings.nc_topic_note":"중요: 문제와 이정표만 뜹니다. 로그만: 아무것도 뜨지 않습니다. ⏸️ 문제가 생기면 시계를 멈춥니다.",
 "settings.pace_t_per_day":"시뮬레이션 하루에 {t}",
 "settings.saved_on_this_device":"이 기기에 저장돼요.",
+"settings.serious_tubes":"진지한 튜브",
+"settings.serious_tubes_note":"이 튜브는 진지해요. 원래의 만화 같은 모습과 말투를 지나치게 거창한 무언가로 바꿔요.",
 "settings.the_agent_moves_it":"에이전트가 진행",
 "settings.the_clock_while_an_agent_plays":"에이전트가 플레이하는 동안의 시계",
 "settings.theme":"테마",

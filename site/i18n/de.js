@@ -7013,6 +7013,8 @@
 "settings.nc_topic_note":"Wichtig: nur Ärger und Meilensteine. Nur Log: nichts wird eingeblendet. ⏸️ hält bei Ärger die Uhr an.",
 "settings.pace_t_per_day":"{t} pro simulierten Tag",
 "settings.saved_on_this_device":"Auf diesem Gerät gespeichert.",
+"settings.serious_tubes":"Serious Tubes",
+"settings.serious_tubes_note":"Diese Röhren meinen es ernst. Tauscht den ursprünglichen Cartoon-Look und die Sprüche gegen etwas viel zu Hochtrabendes.",
 "settings.the_agent_moves_it":"Der Agent stellt sie",
 "settings.the_clock_while_an_agent_plays":"Die Uhr, während ein Agent spielt",
 "settings.theme":"Design",

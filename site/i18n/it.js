@@ -7011,6 +7011,8 @@
 "settings.nc_topic_note":"Importanti: solo guai e traguardi. Solo registro: non compare nulla. ⏸️ ferma l’orologio in caso di guai.",
 "settings.pace_t_per_day":"{t} per giorno simulato",
 "settings.saved_on_this_device":"Salvate su questo dispositivo.",
+"settings.serious_tubes":"Serious Tubes",
+"settings.serious_tubes_note":"Questi tubi fanno sul serio. Sostituisce l'aspetto da cartone animato e le frasi originali con qualcosa di fin troppo pretenzioso.",
 "settings.the_agent_moves_it":"Lo muove l'agente",
 "settings.the_clock_while_an_agent_plays":"L'orologio mentre gioca un agente",
 "settings.theme":"Tema",

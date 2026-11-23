@@ -7012,6 +7012,8 @@
 "settings.nc_quiet":"Ruhig",
 "settings.nc_topic_note":"Wichtig: nur Ärger und Meilensteine. Nur Log: nichts wird eingeblendet. ⏸️ hält bei Ärger die Uhr an.",
 "settings.pace_t_per_day":"{t} pro simulierten Tag",
+"settings.real_names":"Echte Firmennamen",
+"settings.real_names_note":"Zeigt die echte Firma hinter jedem Wortspiel. Nur in der Anzeige; dein Spielstand behält die Namen aus dem Spiel. Lädt die Seite neu.",
 "settings.saved_on_this_device":"Auf diesem Gerät gespeichert.",
 "settings.serious_tubes":"Serious Tubes",
 "settings.serious_tubes_note":"Diese Röhren meinen es ernst. Tauscht den ursprünglichen Cartoon-Look und die Sprüche gegen etwas viel zu Hochtrabendes.",

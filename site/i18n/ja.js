@@ -7013,6 +7013,8 @@
 "settings.nc_quiet":"控えめ",
 "settings.nc_topic_note":"重要：トラブルと節目だけ表示。ログのみ：何も表示しません。⏸️ はトラブルで時計を止めます。",
 "settings.pace_t_per_day":"1日あたり{t}",
+"settings.real_names":"実在の企業名",
+"settings.real_names_note":"それぞれのダジャレの元になった実在の企業を表示します。表示だけで、セーブにはゲーム内の名前が残ります。ページを再読み込みします。",
 "settings.saved_on_this_device":"この端末に保存されます。",
 "settings.serious_tubes":"シリアス・チューブ",
 "settings.serious_tubes_note":"このチューブは本気です。元のマンガ風の見た目と言い回しを、気取りすぎた何かに置き換えます。",

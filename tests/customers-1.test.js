@@ -720,7 +720,7 @@ test('the faster sales trial signs exactly the offers the two-pass trial signs',
     assert.ok(ev('S.biz.some(x=>BIZ_T[x.type].event&&x.start>S.day)'), 'the fixture has events booked ahead, so the shortcut runs');
     const seen = { yes: 0, no: 0, skipped: 0, third: 0 };
     ev('window.__n=0;const _c=compute;window.compute=function(){__n++;return _c.apply(this,arguments)}');
-    for (let day = 0; day < 3; day++) {
+    for (let day = 0; day < 4; day++) {
       ev(`__reseed(${1000 + day});S.offers=[];for(let i=0;i<10;i++)spawnOffer();`);
       // Small offers that fit, and on alternate days a squeeze, so offers fail on capacity and on others' service too.
       ev(`for(const o of S.offers)o.bw=Math.max(1,Math.round(o.bw*${day % 2 ? 1 : 0.05}))`);

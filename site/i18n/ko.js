@@ -5151,6 +5151,7 @@
 "network_buyers.quote_cut":"견적 −{p}%",
 "network_buyers.quote_list":"정가로 견적",
 "network_buyers.resell":"나는 상대의 공급자인 {up}에서 트랜짓을 사고 있어요. 더해 주는 게 적어서 나를 고르는 일은 드물어요.",
+"network_buyers.resell_some":"트랜짓 일부를 상대의 공급자인 {up}에서 사고 있어서 더해 주는 가치가 조금 줄어요.",
 "network_buyers.selective_desc":"IX의 작은 네트워크, 그리고 PeeringDB를 최신으로 유지하는 신규 네트워크와는 세션을 맺고 나머지는 조용히 거절해요. 라우트 서버는 쓰지 않아요. 트랜짓을 더 이상 사지 않으면, 피어나 고객을 통해 나에게 닿지 못하는 콘텐츠 네트워크가 돈을 내고 피어링해요.",
 "network_buyers.terms":"약정 {commit} (약 {g} 중) · {price}/Gbps, 95퍼센타일",
 "network_buyers.type":"트랜짓을 사는 네트워크",

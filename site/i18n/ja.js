@@ -5152,6 +5152,7 @@
 "network_buyers.quote_cut":"見積もり −{p}%",
 "network_buyers.quote_list":"定価で見積もる",
 "network_buyers.resell":"あなたは相手自身のプロバイダーである{up}からトランジットを買っています。付加価値が小さいので、めったに選ばれません。",
+"network_buyers.resell_some":"トランジットの一部を相手自身のプロバイダーである{up}から買っているので、付加価値が少し下がります。",
 "network_buyers.selective_desc":"IXの小規模ネットワークと、PeeringDBを最新にしている新顔とはセッションを張り、それ以外はそっと断ります。ルートサーバーは使いません。トランジットを買わなくなると、ピアやカスタマー経由であなたに届かないコンテンツネットワークは、お金を払ってピアリングします。",
 "network_buyers.terms":"コミット {commit}（約 {g} のうち）· {price}/Gbps、95パーセンタイル",
 "network_buyers.type":"トランジットを買うネットワーク",

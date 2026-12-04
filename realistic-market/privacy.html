@@ -6,7 +6,12 @@
 <title>Privacy — Series of Tubes</title>
 <meta name="description" content="What Series of Tubes keeps on your device, what it sends to Multimode servers (the game's multiplayer), and what those servers keep.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@700;800&display=swap">
+<style>
+  @font-face{font-family:'Baloo 2';font-display:swap;font-weight:400 800;src:url(/fonts/baloo-2-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'Baloo 2';font-display:swap;font-weight:400 800;src:url(/fonts/baloo-2-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:'Nunito';font-display:swap;font-weight:200 1000;src:url(/fonts/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'Nunito';font-display:swap;font-weight:200 1000;src:url(/fonts/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2C60-2C7F,U+A720-A7FF}
+</style>
 <style>
   :root{--sea:#57C4E5;--ink:#1E2640;--ink2:#55608A;--paper:#fff;--sun:#FFD23F;--me:#FF4F9A}
   body{margin:0;background:var(--sea);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;padding:16px max(16px,env(safe-area-inset-left,0px));box-sizing:border-box}
@@ -92,8 +97,8 @@
       <li>how long the page stayed open;</li>
       <li>the names of some moments in the game, such as starting a new game, earning a badge or importing a save.</li>
     </ul>
-    <p>It sets no cookies and stores nothing in your browser. Copies of the game anywhere else send nothing, and this
-      page loads no counter at all.</p>
+    <p>It sets no cookies and stores nothing in your browser. Copies of the game anywhere else send nothing (the
+      iPhone and iPad app, below, counts the same way), and this page loads no counter at all.</p>
     <p>The counter is <a href="https://github.com/fjaeckel/ridiculytics">ridiculytics</a>, made by the game's author and
       run on our own server. It has no database and writes nothing to disk: it only keeps running counts in memory, by
       page, by the site you came from (its host name only), by country, browser, operating system, device type and screen
@@ -101,6 +106,17 @@
       look up the country, and is never stored or logged. Unique visitors are counted with a one-way hash salted with a
       secret that changes every 24 hours and is never written down, so visits cannot be linked across days or across
       sites.</p>
+
+    <h2>The iPhone and iPad app</h2>
+    <p>The app is the same game, carried inside it: everything above holds, your saves stay on your device, and Multimode
+      is off until you join a server. It counts visits with the same counter as the website, from a copy it carries,
+      reported apart as app.seriesoftub.es: the same three things as above, except that the page's address is the
+      app's own and there is no page you came from. To stay current it asks seriesoftub.es for the weekly
+      puzzle, scenario and challenge, the list of Multimode servers and the list of banned networks, the same files the
+      website loads; seriesoftub.es is served by GitHub Pages, which sees those requests as it sees any visit to the
+      website. Without a connection the app uses the copies it came with. To tell you when a newer version is in the App
+      Store, it asks Apple's App Store, at most every six hours, which version the app is at there, and it sends nothing
+      else: the request names the app and your country, as the App Store app itself does.</p>
 
     <h2>Leaving</h2>
     <ul>

@@ -1,13 +1,8 @@
 {
-  "version": "5.5.0",
-  "date": "2026-11-25",
+  "version": "5.11.1",
+  "date": "2026-12-04",
   "notes": [
-    "A supercluster leg that is too slow for its latency limit now says it is stalled. Its run row in the Cloud tab shows the path it takes, how slow it is and what would fix it, the NOC marks the region pair red, and the row shows the whole run's fee instead of $0. (#475)",
-    "Your own power plants now let a cloud region grow during a moratorium on new grid connections. A new region, an upgrade or the move out of a cage goes ahead when your running generation has the megawatts to spare, and the refusal says how many are missing. New zones still wait for the moratorium to end. (#474)",
-    "The NOC intern no longer reruns a failed failover drill every day. A pair whose drill failed now waits the drill order's interval like a passed one, and the failure notice says so, so you can fix the failover and drill it yourself. (#472)",
-    "You can now rename an exchange you founded from its panel. It kept the name it got on the day you founded it, even after you renamed your network. (#480)",
-    "EU users' data may now live in a country the EU trusts with it, such as Switzerland, the UK, Norway or Japan. A region in Zurich serves EU users, and a Frankfurt region backed up to Zurich or London no longer pays for transfer lawyers. The US still counts as outside. (#483)",
-    "You can now lay your own subsea cable between two landing cities with sea between them, even on the same landmass, such as Jerusalem or Beirut to Athens, or Cairo to Singapore. Istanbul's cables now reach the Mediterranean through the Bosporus and the Dardanelles. Inland routes still need fiber dug over land, and the window says when the sea way round is too long. (#484)"
+    "With Geopolitics on, the dark fiber window now says why fiber is not for sale: a state gateway, or a closed border, instead of always blaming the Chinese border."
   ],
   "story": []
 }
